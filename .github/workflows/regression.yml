@@ -6,6 +6,7 @@ jobs:
     strategy:
       matrix:
         pg:
+          - 19
           - 18
           - 17
           - 16
@@ -52,6 +53,7 @@ jobs:
     strategy:
       matrix:
         pg:
+          - 19
           - 18
           - 17
           - 16
@@ -97,6 +99,7 @@ jobs:
     strategy:
       matrix:
         pg:
+          - 19
           - 18
           - 17
           - 16
