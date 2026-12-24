@@ -2,8 +2,12 @@
 
 \pset pager off
 
+-- quiet, so the output is the same whether or not an earlier test left
+-- pgnodemx installed
+SET client_min_messages = warning;
 DROP EXTENSION IF EXISTS pgnodemx;
 DROP EXTENSION IF EXISTS pgcrypto;
+RESET client_min_messages;
 
 -- pgcrypto 1.4 (PostgreSQL 18) also defines fips_mode(): both orders must work
 CREATE EXTENSION pgnodemx;
